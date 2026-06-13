@@ -1,0 +1,44 @@
+<context>
+We are building a React-based demo application for tracking soccer watch parties in Boston, MA. The goal is to create a functional prototype that connects matches, local pubs/locations, and fan communities.
+</context>
+
+<task>
+Generate a complete, functional React project that implements the features below using comprehensive dummy data.
+</task>
+
+<features>
+1. **Homepage:**
+   - **Upcoming Panel:** A feed of matches happening soon, displaying the match details (teams, time) and the specific Boston location hosting the watch party (e.g., "The Banshee", "Phoenix Landing").
+   - **Favorite Teams:** A feature allowing users to pick their favorite clubs. Once selected, render a filtered section on the homescreen showing *only* the upcoming matches and watch locations for those specific teams.
+2. **Calendar Page:**
+   - A dedicated view showing all scheduled matches and their corresponding watch locations across the upcoming weeks.
+3. **Crowdsourcing Hub:**
+   - A form or modal allowing users to submit crowdsourced information (e.g., suggesting a new watch party location for an unlisted match). For this demo, it should temporarily update the local state to reflect the new submission.
+</features>
+
+<data_structure>
+Create robust dummy data to populate the app. Include:
+- `locations`: Boston-specific soccer bars (name, address, neighborhood).
+- `teams`: A mix of popular Premier League, MLS, and Champions League teams.
+- `matches`: Upcoming fixtures with dates and times.
+- `watchParties`: Junction data connecting specific matches to specific locations.
+</data_structure>
+
+<styling_constraints>
+CRITICAL INSTRUCTION: DO NOT use typical "AI slop" styling (e.g., sleek, modern, professional, minimalist corporate interfaces, or generic Tailwind components). 
+
+Instead, implement a distinct, heavily opinionated visual theme rooted in soccer culture. Choose one of the following aesthetics and apply it aggressively throughout the app:
+- **"The Fanzine":** Gritty retro styling, high-contrast black and neon colors, halftone dot patterns, bold brutalist typography, and paper textures.
+- **"The Pitch":** Deep turf greens, stark chalk-white borders, stadium scoreboard digital fonts for times, and club-scarf striped accents.
+- **"The Local Pub":** Dark wood color palettes, chalkboard-style typography for menus/matches, and warm amber lighting accents.
+</styling_constraints>
+
+<execution_steps>
+1. Initialize the project structure, routing, and state management approach.
+2. Define the dummy data arrays and the core state (including the user's selected favorite teams).
+3. Build the core layout and navigation, establishing the chosen soccer-centric styling theme globally.
+4. Implement the Homepage, ensuring the Favorite Teams logic properly filters the dummy data.
+5. Implement the Calendar view.
+6. Implement the Crowdsourcing submission feature.
+7. Review the UI to verify it strictly adheres to the styling constraints and successfully avoids generic, sterile design.
+</execution_steps>

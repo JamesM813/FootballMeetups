@@ -1,0 +1,86 @@
+.calendarPage {
+  min-height: calc(100vh - 64px);
+}
+
+.calendarHeader {
+  background: var(--wood-mid);
+  border-bottom: 2px solid var(--wood-grain);
+}
+
+.pageTitle {
+  font-family: var(--font-chalk);
+  font-size: 2.5rem;
+  color: var(--amber-bright);
+  line-height: 1.1;
+  margin-bottom: 0.3rem;
+}
+
+.pageSubtitle {
+  color: var(--chalk-dim);
+  font-size: 0.95rem;
+}
+
+/* Inside .section-light */
+.dayGroup {
+  margin-bottom: 1.75rem;
+}
+
+.dayHeader {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  padding-left: 0.75rem;
+  border-left: 4px solid var(--amber);
+}
+
+.dayName {
+  font-family: var(--font-chalk);
+  font-size: 1.3rem;
+  color: var(--panel-ink);
+  font-weight: 700;
+}
+
+.dayCount {
+  font-family: var(--font-score);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--panel-ink-faint);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+/* On the light panel, cards need to adapt */
+.list :global(.card) {
+  background: #fff;
+  border-left-color: var(--amber);
+}
+
+.weekDivider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1.25rem 0 1.5rem;
+}
+
+.weekLabel {
+  font-family: var(--font-score);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--panel-ink-faint);
+  white-space: nowrap;
+}
+
+.weekLine {
+  flex: 1;
+  height: 1px;
+  background: var(--panel-border);
+}

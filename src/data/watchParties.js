@@ -1,0 +1,18 @@
+export const watchParties = [
+  { id: 'wp1',  matchId: 'm1',  locationId: 'l1', confirmedBy: 'staff' },
+  { id: 'wp2',  matchId: 'm2',  locationId: 'l2', confirmedBy: 'staff' },
+  { id: 'wp3',  matchId: 'm3',  locationId: 'l3', confirmedBy: 'community' },
+  { id: 'wp4',  matchId: 'm4',  locationId: 'l4', confirmedBy: 'staff' },
+  { id: 'wp5',  matchId: 'm5',  locationId: 'l5', confirmedBy: 'staff' },
+  { id: 'wp6',  matchId: 'm6',  locationId: 'l6', confirmedBy: 'community' },
+  { id: 'wp7',  matchId: 'm7',  locationId: 'l1', confirmedBy: 'staff' },
+  { id: 'wp8',  matchId: 'm8',  locationId: 'l7', confirmedBy: 'staff' },
+  { id: 'wp9',  matchId: 'm9',  locationId: 'l2', confirmedBy: 'community' },
+  { id: 'wp10', matchId: 'm10', locationId: 'l8', confirmedBy: 'staff' },
+  { id: 'wp11', matchId: 'm11', locationId: 'l3', confirmedBy: 'staff' },
+  { id: 'wp12', matchId: 'm12', locationId: 'l4', confirmedBy: 'community' },
+  { id: 'wp13', matchId: 'm13', locationId: 'l5', confirmedBy: 'staff' },
+  { id: 'wp14', matchId: 'm14', locationId: 'l6', confirmedBy: 'staff' },
+  { id: 'wp15', matchId: 'm15', locationId: 'l7', confirmedBy: 'community' },
+  { id: 'wp16', matchId: 'm16', locationId: 'l8', confirmedBy: 'staff' },
+]

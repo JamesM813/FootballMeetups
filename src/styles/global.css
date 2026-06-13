@@ -1,0 +1,141 @@
+:root {
+  --wood-dark: #0f0800;
+  --wood-mid: #1e1000;
+  --wood-light: #2d1a00;
+  --wood-grain: #3d2400;
+  --amber: #d4852a;
+  --amber-bright: #ffa500;
+  --chalk: #f5f0e8;
+  --chalk-dim: #c8bfad;
+  --chalk-faint: #7a7060;
+  --green-felt: #1a3d1a;
+  --red-accent: #c0392b;
+  --community-gold: #f0c040;
+
+  /* Light panel palette */
+  --panel-bg: #f5e4c0;
+  --panel-border: #ddc898;
+  --panel-ink: #1a0a00;
+  --panel-ink-dim: #5a3c18;
+  --panel-ink-faint: #9a7848;
+
+  --font-chalk: 'Caveat', cursive;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-score: 'Oswald', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  min-height: 100vh;
+}
+
+body {
+  background-color: var(--wood-dark);
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 80px,
+      rgba(61, 36, 0, 0.15) 80px,
+      rgba(61, 36, 0, 0.15) 82px
+    ),
+    repeating-linear-gradient(
+      180deg,
+      transparent,
+      transparent 40px,
+      rgba(61, 36, 0, 0.08) 40px,
+      rgba(61, 36, 0, 0.08) 42px
+    );
+  color: var(--chalk);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Full-width light-toned section band */
+.section-light {
+  background: var(--panel-bg);
+  color: var(--panel-ink);
+  border-top: 2px solid var(--panel-border);
+  border-bottom: 2px solid var(--panel-border);
+}
+
+.section-light .section-heading {
+  color: var(--panel-ink);
+}
+
+.section-light a {
+  color: var(--amber);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-chalk);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+a {
+  color: var(--amber);
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+
+.section-heading {
+  font-family: var(--font-chalk);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--chalk);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-bottom: 3px solid var(--amber);
+  padding-bottom: 0.3em;
+  margin-bottom: 1.25rem;
+  display: inline-block;
+}
+
+.page-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.badge {
+  font-family: var(--font-score);
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 2px 7px;
+  border-radius: 2px;
+}
+
+.badge--staff {
+  background: var(--amber);
+  color: var(--wood-dark);
+}
+
+.badge--community {
+  background: var(--community-gold);
+  color: var(--wood-dark);
+}
+
+.badge--league {
+  background: var(--green-felt);
+  color: var(--chalk);
+  border: 1px solid rgba(255,255,255,0.15);
+}

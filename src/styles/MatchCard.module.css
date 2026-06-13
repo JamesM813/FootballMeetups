@@ -1,0 +1,128 @@
+.card {
+  background: var(--wood-light);
+  border-left: 5px solid var(--amber);
+  border-radius: 2px;
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: border-color 0.15s, transform 0.1s;
+  position: relative;
+}
+
+/* On light-panel parents, cards switch to white */
+:global(.section-light) .card {
+  background: #fff;
+  border: 1px solid var(--panel-border);
+  border-left: 5px solid var(--amber);
+}
+
+:global(.section-light) .card .matchup {
+  color: var(--panel-ink);
+}
+
+:global(.section-light) .card .locationName {
+  color: var(--panel-ink);
+}
+
+:global(.section-light) .card .neighborhood {
+  color: var(--panel-ink-faint);
+}
+
+:global(.section-light) .card .date {
+  color: var(--panel-ink-dim);
+}
+
+:global(.section-light) .card .notes {
+  color: var(--panel-ink-faint);
+}
+
+.card:hover {
+  border-left-color: var(--amber-bright);
+  transform: translateX(2px);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.matchup {
+  font-family: var(--font-chalk);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--chalk);
+  line-height: 1.2;
+}
+
+.versus {
+  color: var(--amber);
+  font-weight: 400;
+  margin: 0 0.3em;
+}
+
+.crest {
+  font-size: 1rem;
+  margin-right: 0.2em;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.time {
+  font-family: var(--font-score);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--amber-bright);
+  letter-spacing: 0.03em;
+}
+
+.date {
+  font-family: var(--font-score);
+  font-size: 0.85rem;
+  color: var(--chalk-dim);
+  letter-spacing: 0.03em;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.2rem;
+}
+
+.locationName {
+  font-family: var(--font-chalk);
+  font-size: 1.05rem;
+  color: var(--chalk);
+}
+
+.neighborhood {
+  font-size: 0.8rem;
+  color: var(--chalk-faint);
+}
+
+.notes {
+  font-size: 0.82rem;
+  color: var(--chalk-faint);
+  font-style: italic;
+  margin-top: 0.1rem;
+}
+
+.pin {
+  font-size: 0.85rem;
+  color: var(--amber);
+}
+
+.badges {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  flex-wrap: wrap;
+}

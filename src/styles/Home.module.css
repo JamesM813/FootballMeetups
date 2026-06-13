@@ -1,0 +1,222 @@
+.hero {
+  background: var(--wood-mid);
+  border-bottom: 2px solid var(--wood-grain);
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+}
+
+.heroTitle {
+  font-family: var(--font-chalk);
+  font-size: 3rem;
+  color: var(--amber-bright);
+  line-height: 1.1;
+  margin-bottom: 0.4rem;
+}
+
+.heroSub {
+  color: var(--chalk-dim);
+  font-size: 1rem;
+}
+
+/* ── Team search (lives inside .section-light) ── */
+.searchSection {
+  padding-bottom: 0.5rem;
+}
+
+.searchRow {
+  margin-bottom: 0.75rem;
+}
+
+.searchInput {
+  width: 100%;
+  max-width: 360px;
+  padding: 0.5em 0.9em;
+  border: 2px solid var(--panel-border);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--panel-ink);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: var(--amber);
+  box-shadow: 0 0 0 3px rgba(212, 133, 42, 0.18);
+}
+
+/* League filter tabs */
+.leagueTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.leagueTab {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.3em 0.85em;
+  border: 2px solid var(--panel-border);
+  border-radius: 20px;
+  background: transparent;
+  color: var(--panel-ink-dim);
+  cursor: pointer;
+  transition: background 0.13s, border-color 0.13s, color 0.13s;
+  white-space: nowrap;
+}
+
+.leagueTab:hover {
+  background: rgba(212, 133, 42, 0.12);
+  border-color: var(--amber);
+  color: var(--panel-ink);
+}
+
+.activeTab {
+  background: var(--amber);
+  border-color: var(--amber);
+  color: #fff;
+  font-weight: 700;
+}
+
+.activeTab:hover {
+  background: var(--amber-bright);
+  border-color: var(--amber-bright);
+}
+
+/* Team grid */
+.teamGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.teamChip {
+  display: flex;
+  align-items: center;
+  gap: 0.35em;
+  padding: 0.3em 0.85em;
+  border: 2px solid var(--panel-border);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--panel-ink);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.13s, border-color 0.13s, color 0.13s;
+}
+
+.teamChip:hover {
+  border-color: var(--amber);
+  background: rgba(212, 133, 42, 0.08);
+}
+
+.teamChip.selected {
+  background: var(--amber);
+  border-color: var(--amber-bright);
+  color: #fff;
+  font-weight: 600;
+}
+
+.chipCrest {
+  font-size: 0.9rem;
+}
+
+.noResults {
+  color: var(--panel-ink-faint);
+  font-style: italic;
+  padding: 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+/* Selected teams bar */
+.selectedBar {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--panel-border);
+  margin-top: 0.25rem;
+}
+
+.selectedLabel {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--panel-ink-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.selectedPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  flex: 1;
+}
+
+.selectedPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25em;
+  background: var(--wood-light);
+  color: var(--chalk);
+  border: 1px solid var(--wood-grain);
+  border-radius: 3px;
+  padding: 0.15em 0.5em;
+  font-size: 0.8rem;
+}
+
+.pillRemove {
+  background: none;
+  border: none;
+  color: var(--chalk-faint);
+  font-size: 1rem;
+  line-height: 1;
+  padding: 0 0.1em;
+  cursor: pointer;
+  transition: color 0.1s;
+}
+
+.pillRemove:hover {
+  color: var(--chalk);
+}
+
+.clearAll {
+  font-size: 0.75rem;
+  background: none;
+  border: 1px solid var(--panel-border);
+  color: var(--panel-ink-faint);
+  padding: 0.2em 0.6em;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: color 0.13s, border-color 0.13s;
+}
+
+.clearAll:hover {
+  color: var(--panel-ink);
+  border-color: var(--panel-ink-dim);
+}
+
+/* ── Fixtures sections ── */
+.section {
+  margin-bottom: 2.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1rem;
+}
+
+.empty {
+  color: var(--chalk-faint);
+  padding: 1rem 0;
+  font-style: italic;
+  font-size: 0.9rem;
+}

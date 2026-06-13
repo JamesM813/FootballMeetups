@@ -1,0 +1,87 @@
+.banner {
+  background: var(--wood-mid);
+  border-bottom: 2px solid var(--wood-grain);
+}
+
+.bannerTitle {
+  font-family: var(--font-chalk);
+  font-size: 2.5rem;
+  color: var(--amber-bright);
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+}
+
+.bannerText {
+  color: var(--chalk-dim);
+  font-size: 0.95rem;
+  max-width: 580px;
+  margin-bottom: 1.25rem;
+  line-height: 1.65;
+}
+
+.submitBtn {
+  background: var(--amber);
+  color: #fff;
+  border: none;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 0.6em 1.5em;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background 0.15s;
+  letter-spacing: 0.02em;
+}
+
+.submitBtn:hover {
+  background: var(--amber-bright);
+}
+
+/* Community tips — inside .section-light */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+  padding-bottom: 0.5rem;
+}
+
+.empty {
+  color: var(--panel-ink-faint);
+  font-style: italic;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+}
+
+/* Stats footer — back on dark background */
+.stats {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--wood-grain);
+}
+
+.stat {
+  text-align: center;
+}
+
+.statNum {
+  font-family: var(--font-score);
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--amber-bright);
+  display: block;
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--chalk-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-top: 0.3rem;
+  display: block;
+}
